@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mike's Delights — Feeding Las Vegas with Love | Soul Food Truck &amp; Catering</title>
+  <meta name="description" content="Mike's Delights is a North Las Vegas soul food food truck and catering business founded by Michael Smith. Authentic Southern soul food, affordable meals, and a mission to feed neighbors in need." />
+  <meta property="og:title" content="Mike's Delights — Feeding Las Vegas with Love" />
+  <meta property="og:description" content="One Community. One Love. One Meal at a Time. Authentic Southern soul food and catering in North Las Vegas, NV." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/logo-badge.png" />
+
+  <!-- Brand Typography System: Playfair Display Bold, Bebas Neue Bold, Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" id="nav-brand-link" aria-label="Mike's Delights home">
+        <img src="assets/logo-badge.png" alt="Mike's Delights official badge logo" class="nav-logo" />
+        <span class="brand-wordmark">
+          <span class="wordmark-main">Mike's Delights</span>
+          <span class="wordmark-sub">North Las Vegas, NV</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#mission" class="nav-link" id="nav-link-mission">Our Mission</a></li>
+          <li><a href="#story" class="nav-link" id="nav-link-story">Our Story</a></li>
+          <li><a href="#menu" class="nav-link" id="nav-link-menu">Menu</a></li>
+          <li><a href="#catering" class="nav-link" id="nav-link-catering">Catering</a></li>
+          <li><a href="#vision" class="nav-link" id="nav-link-vision">Brand Vision</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#connect" class="btn btn-gold btn-sm" id="nav-cta-connect">Book Catering</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#mission" class="mobile-nav-link">Our Mission</a></li>
+        <li><a href="#story" class="mobile-nav-link">Our Story</a></li>
+        <li><a href="#menu" class="mobile-nav-link">Menu</a></li>
+        <li><a href="#catering" class="mobile-nav-link">Catering</a></li>
+        <li><a href="#vision" class="mobile-nav-link">Brand Vision</a></li>
+        <li><a href="#connect" class="btn btn-gold btn-block mobile-drawer-cta">Book Catering &amp; Updates</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top" aria-label="Welcome to Mike's Delights">
+      <div class="hero-media">
+        <img
+          src="assets/hero-soul-food.jpg"
+          alt="A warm Southern soul food spread with crispy fried chicken, baked macaroni and cheese, braised collard greens, candied yams, golden cornbread, and iced sweet tea"
+          class="hero-bg-img"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">North Las Vegas, Nevada &middot; Soul Food &amp; Catering</p>
+            <h1 class="hero-title">Feeding Las Vegas with Love.</h1>
+            <p class="hero-slogan">One Community. One Love. One Meal at a Time.</p>
+            <p class="hero-lead">
+              Authentic Southern comfort cooked with heart, priced for everyday Las Vegas families,
+              and rooted in a mission to share hot meals with neighbors facing food insecurity.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#menu" class="btn btn-gold" id="hero-btn-menu">Explore the Menu</a>
+              <a href="#connect" class="btn btn-outline-light" id="hero-btn-connect">Catering &amp; Inquiries</a>
+            </div>
+          </div>
+
+          <div class="hero-badge-wrap">
+            <img
+              src="assets/logo-badge.png"
+              alt="Mike's Delights badge featuring a chef's hat, crossed utensils, Las Vegas skyline, and Feeding Las Vegas With Love ribbon"
+              class="hero-logo-badge"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-strip">
+        <div class="container hero-strip-inner">
+          <span class="strip-item">Southern Soul Food Tradition</span>
+          <span class="strip-dot" aria-hidden="true"></span>
+          <span class="strip-item">Founded by Michael Smith</span>
+          <span class="strip-dot" aria-hidden="true"></span>
+          <span class="strip-item">Food Truck &amp; Event Catering</span>
+          <span class="strip-dot" aria-hidden="true"></span>
+          <span class="strip-item">Community-Driven Mission</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Twin Commitments / Mission Section (Royal Blue Band) -->
+    <section class="section mission-section" id="mission" aria-labelledby="mission-heading">
+      <div class="container">
+        <div class="section-header section-header-center light-text">
+          <p class="section-kicker gold-text">Purpose &amp; Heart</p>
+          <h2 class="section-title" id="mission-heading">Two Central Commitments to Our City</h2>
+          <p class="section-subtitle">
+            Mike's Delights is being built to serve more than a plate of food &mdash; it is a neighborhood
+            commitment to dignity, hospitality, and showing up for Las Vegas.
+          </p>
+        </div>
+
+        <div class="commitments-grid">
+          <article class="commitment-card">
+            <div class="commitment-top">
+              <span class="commitment-num">01</span>
+              <span class="status-tag">Planned Program</span>
+            </div>
+            <h3 class="commitment-title">Free Meals for Neighbors Experiencing Homelessness</h3>
+            <p class="commitment-text">
+              Our founding goal is to dedicate outreach meal service to individuals experiencing
+              homelessness and residents facing food insecurity across Las Vegas. This community
+              program is part of our upcoming launch plan &mdash; and we welcome local partners and
+              supporters who want to help bring it to life.
+            </p>
+            <a href="#connect" class="text-cta" id="mission-partner-link" data-inquiry-tab="community">
+              Partner on Community Meals <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="commitment-card">
+            <div class="commitment-top">
+              <span class="commitment-num">02</span>
+              <span class="status-tag status-tag-solid">Core Menu Promise</span>
+            </div>
+            <h3 class="commitment-title">Delicious, Affordable Soul Food for Families</h3>
+            <p class="commitment-text">
+              Comfort food made from classic Southern recipes should feel welcoming and within reach.
+              Whether ordering a weeknight dinner plate or hosting a family gathering, our menu is
+              designed to serve generous portions at honest, everyday Las Vegas prices.
+            </p>
+            <a href="#menu" class="text-cta" id="mission-menu-link">
+              View Sample Launch Menu <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="values-row" aria-label="Core brand values">
+          <div class="value-item">
+            <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+            </svg>
+            <span class="value-label">Community</span>
+          </div>
+          <div class="value-item">
+            <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/>
+              <path d="M7 2v20"/>
+              <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+            </svg>
+            <span class="value-label">Good Food</span>
+          </div>
+          <div class="value-item">
+            <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+            <span class="value-label">Giving Back</span>
+          </div>
+          <div class="value-item">
+            <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/>
+            </svg>
+            <span class="value-label">Las Vegas Proud</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder Story Section (Warm Cream Editorial Band) -->
+    <section class="section story-section" id="story" aria-labelledby="story-heading">
+      <div class="container story-grid">
+        <div class="story-media">
+          <div class="story-photo-frame">
+            <img
+              src="assets/plate-closeup.jpg"
+              alt="Plate of golden crispy fried chicken with baked macaroni and cheese and slow-cooked collard greens"
+              class="story-img"
+            />
+            <div class="story-photo-caption">
+              <span class="caption-kicker">Neighborhood Kitchen Spirit</span>
+              <p>Classic Southern comfort prepared fresh, served with warmth and respect.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-copy">
+          <p class="section-kicker blue-text">Founder's Story</p>
+          <h2 class="section-title dark-text" id="story-heading">Raised in Las Vegas.<br />Built to Give Back.</h2>
+          <p class="story-paragraph">
+            Born and raised in Las Vegas, founder <strong>Michael Smith</strong> knows firsthand what
+            it means to love a city and want to see its people cared for. After years of hard work,
+            Michael invested his personal savings into building Mike's Delights &mdash; not simply
+            to launch a food truck, but to create a lasting way to serve his neighbors.
+          </p>
+          <p class="story-paragraph">
+            Every detail of Mike's Delights carries the feeling of walking into a welcoming
+            neighborhood kitchen: comforting aromas, genuine hospitality, fair prices for working
+            families, and a heartfelt determination to lend a hand to Las Vegas residents facing
+            tough times.
+          </p>
+
+          <blockquote class="story-quote">
+            <p>&ldquo;One Community. One Love. One Meal at a Time.&rdquo;</p>
+            <footer>&mdash; Michael Smith, Founder &middot; North Las Vegas, Nevada</footer>
+          </blockquote>
+
+          <div class="story-meta-row">
+            <div class="meta-block">
+              <span class="meta-label">Hometown</span>
+              <span class="meta-value">North Las Vegas, NV</span>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">Soul Food, Catering &amp; Outreach</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section (Deep Kitchen Board Band) -->
+    <section class="section menu-section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header section-header-center light-text">
+          <p class="section-kicker gold-text">Authentic Southern Comfort</p>
+          <h2 class="section-title" id="menu-heading">The Mike's Delights Menu</h2>
+          <p class="section-subtitle">
+            Timeless soul food favorites and homemade sides crafted for comfort, flavor, and
+            everyday affordability.
+          </p>
+        </div>
+
+        <!-- Menu Category Filter Tabs -->
+        <div class="menu-filters" role="tablist" aria-label="Filter menu categories">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all" id="filter-all">
+            All Favorites
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="dinners" id="filter-dinners">
+            Soul Food Dinners
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="sides" id="filter-sides">
+            Homemade Sides
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="specials" id="filter-specials">
+            Specials
+          </button>
+        </div>
+
+        <!-- Entrees Photo Grid -->
+        <div class="menu-group" data-category="dinners">
+          <div class="menu-group-heading">
+            <h3>Soul Food Favorites</h3>
+            <span class="heading-rule" aria-hidden="true"></span>
+            <span class="group-note">Generous Dinner Plates</span>
+          </div>
+
+          <div class="dish-grid">
+            <article class="dish-card">
+              <div class="dish-img-wrap">
+                <img src="assets/hero-soul-food.jpg" alt="Crispy golden Southern fried chicken dinner served with sides" class="dish-img" />
+              </div>
+              <div class="dish-body">
+                <div class="dish-title-row">
+                  <h4 class="dish-name">Fried Chicken Dinner</h4>
+                  <span class="dish-price">$15</span>
+                </div>
+                <p class="dish-desc">Seasoned to the bone and fried to a crisp golden crunch &mdash; comfort that tastes like home.</p>
+              </div>
+            </article>
+
+            <article class="dish-card">
+              <div class="dish-img-wrap">
+                <img src="assets/bbq-ribs.jpg" alt="Slow-cooked BBQ ribs dinner with smoky caramelized glaze" class="dish-img" />
+              </div>
+              <div class="dish-body">
+                <div class="dish-title-row">
+                  <h4 class="dish-name">BBQ Ribs Dinner</h4>
+                  <span class="dish-price">$16</span>
+                </div>
+                <p class="dish-desc">Slow-cooked tender ribs glazed in rich, smoky barbecue sauce for deep Southern flavor.</p>
+              </div>
+            </article>
+
+            <article class="dish-card">
+              <div class="dish-img-wrap">
+                <img src="assets/smothered-pork-chops.jpg" alt="Golden-brown smothered pork chops in savory onion gravy" class="dish-img" />
+              </div>
+              <div class="dish-body">
+                <div class="dish-title-row">
+                  <h4 class="dish-name">Smothered Pork Chops</h4>
+                  <span class="dish-price">$16</span>
+                </div>
+                <p class="dish-desc">Seared pork chops simmered until fork-tender in savory homestyle onion gravy.</p>
+              </div>
+            </article>
+
+            <article class="dish-card">
+              <div class="dish-img-wrap">
+                <img src="assets/meatloaf.jpg" alt="Homemade glazed Southern meatloaf dinner with green beans and cornbread" class="dish-img" />
+              </div>
+              <div class="dish-body">
+                <div class="dish-title-row">
+                  <h4 class="dish-name">Meatloaf Dinner</h4>
+                  <span class="dish-price">$15</span>
+                </div>
+                <p class="dish-desc">Hearty, well-seasoned homestyle meatloaf topped with a sweet-tangy caramelized glaze.</p>
+              </div>
+            </article>
+
+            <article class="dish-card">
+              <div class="dish-img-wrap">
+                <img src="assets/fish-dinner.jpg" alt="Crispy cornmeal-crusted Southern fried fish fillets with lemon" class="dish-img" />
+              </div>
+              <div class="dish-body">
+                <div class="dish-title-row">
+                  <h4 class="dish-name">Fish Dinner</h4>
+                  <span class="dish-price">$15</span>
+                </div>
+                <p class="dish-desc">Crisp cornmeal-crusted fried fish fillets served piping hot with fresh lemon.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Sides & Special Split Row -->
+        <div class="sides-specials-grid">
+          <div class="menu-group sides-board" data-category="sides">
+            <div class="menu-group-heading">
+              <h3>Classic Sides</h3>
+              <span class="heading-rule" aria-hidden="true"></span>
+              <span class="group-note">Made with Love</span>
+            </div>
+
+            <ul class="sides-list">
+              <li class="side-row">
+                <div>
+                  <h4 class="side-name">Mac &amp; Cheese</h4>
+                  <p class="side-desc">Baked creamy and bubbling with a golden browned cheese crust.</p>
+                </div>
+                <span class="side-price">$5</span>
+              </li>
+              <li class="side-row">
+                <div>
+                  <h4 class="side-name">Collard Greens</h4>
+                  <p class="side-desc">Slow-braised greens seasoned low and slow in savory pot liquor.</p>
+                </div>
+                <span class="side-price">$5</span>
+              </li>
+              <li class="side-row">
+                <div>
+                  <h4 class="side-name">Candied Yams</h4>
+                  <p class="side-desc">Tender sweet potatoes glazed in warm butter, spice, and brown sugar.</p>
+                </div>
+                <span class="side-price">$5</span>
+              </li>
+              <li class="side-row">
+                <div>
+                  <h4 class="side-name">Green Beans</h4>
+                  <p class="side-desc">Classic homestyle seasoned green beans cooked comforting and tender.</p>
+                </div>
+                <span class="side-price">$5</span>
+              </li>
+              <li class="side-row">
+                <div>
+                  <h4 class="side-name">Cornbread</h4>
+                  <p class="side-desc">Warm, golden-baked Southern cornbread with a soft crumb.</p>
+                </div>
+                <span class="side-price">$3</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-group special-wrapper" data-category="specials">
+            <article class="special-card">
+              <p class="special-kicker">Featured Value</p>
+              <h3 class="special-title">Two-Person Soul Food Special</h3>
+              <div class="special-price-row">
+                <span class="special-price">$30</span>
+                <span class="special-detail">Choose 2 Meats + 2 Sides</span>
+              </div>
+              <p class="special-desc">
+                Share a hearty Southern dinner built for two &mdash; mix and match your favorite
+                Mike's Delights entrées and classic sides.
+              </p>
+              <button type="button" class="btn btn-gold btn-block" id="open-combo-builder-btn">
+                Build Your Two-Person Combo
+              </button>
+              <p class="combo-preview-note" id="saved-combo-note" hidden></p>
+            </article>
+          </div>
+        </div>
+
+        <p class="menu-disclaimer">
+          Sample launch menu and concept pricing shown for preview. Final daily availability,
+          pricing, and service locations will be confirmed upon launch.
+        </p>
+      </div>
+    </section>
+
+    <!-- Catering & Event Service Section -->
+    <section class="section catering-section" id="catering" aria-labelledby="catering-heading">
+      <div class="container catering-grid">
+        <div class="catering-copy">
+          <p class="section-kicker gold-text">Good Food. Great Company.</p>
+          <h2 class="section-title light-text" id="catering-heading">Soul Food Catering for Every Occasion</h2>
+          <p class="catering-lead">
+            Bringing the warmth of a neighborhood kitchen straight to your celebration, workplace,
+            or community gathering across North Las Vegas and the Las Vegas Valley.
+          </p>
+
+          <ul class="occasion-list">
+            <li class="occasion-item">
+              <span class="occasion-check" aria-hidden="true">&#10003;</span>
+              <div>
+                <strong>Private Events</strong>
+                <span>Birthdays, anniversaries, repasts, and milestone celebrations.</span>
+              </div>
+            </li>
+            <li class="occasion-item">
+              <span class="occasion-check" aria-hidden="true">&#10003;</span>
+              <div>
+                <strong>Corporate Events</strong>
+                <span>Team lunches, appreciation days, and workplace gatherings.</span>
+              </div>
+            </li>
+            <li class="occasion-item">
+              <span class="occasion-check" aria-hidden="true">&#10003;</span>
+              <div>
+                <strong>Family Gatherings</strong>
+                <span>Reunions, Sunday dinners, cookouts, and holiday spreads.</span>
+              </div>
+            </li>
+            <li class="occasion-item">
+              <span class="occasion-check" aria-hidden="true">&#10003;</span>
+              <div>
+                <strong>Special Occasions &amp; Community Events</strong>
+                <span>Churches, neighborhood block parties, and meal sponsorship drives.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="catering-status-note">
+            <strong>Food Truck &amp; Launch Update:</strong> Our physical food truck preparation is
+            underway. We are welcoming early catering inquiries, event collaborations, and community
+            partnerships ahead of regular street service.
+          </div>
+
+          <a href="#connect" class="btn btn-gold" id="catering-inquire-btn" data-inquiry-tab="catering">
+            Request Catering Info
+          </a>
+        </div>
+
+        <div class="catering-media">
+          <img
+            src="assets/catering-spread.jpg"
+            alt="Evening outdoor catering buffet spread featuring chafing pans of fried chicken, macaroni and cheese, collard greens, and candied yams under warm string lights"
+            class="catering-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- North Las Vegas Pride & Concept Vision Banner -->
+    <section class="section vision-section" id="vision" aria-labelledby="vision-heading">
+      <div class="vision-bg">
+        <img
+          src="assets/las-vegas-twilight.jpg"
+          alt="Twilight view across a North Las Vegas neighborhood looking south toward the glowing Las Vegas skyline"
+          class="vision-bg-img"
+        />
+        <div class="vision-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container vision-inner">
+        <div class="vision-copy">
+          <p class="section-kicker gold-text">Proudly North Las Vegas</p>
+          <h2 class="section-title light-text" id="vision-heading">Let's Feed Las Vegas Together.</h2>
+          <p class="vision-text">
+            Every logo, uniform, menu board, and future truck graphic is designed to represent
+            Las Vegas pride and welcoming hospitality. Take a look at our promotional concept
+            mockup showing the vision Michael Smith is working to bring onto the streets of our city.
+          </p>
+          <p class="vision-honesty-note">
+            Artwork displayed is a brand concept preview illustrating our future vision &mdash;
+            not a representation of current truck completion or active outreach routes.
+          </p>
+          <button type="button" class="btn btn-outline-light" id="open-poster-lightbox-btn">
+            View Full Concept Poster
+          </button>
+        </div>
+
+        <div class="vision-poster-wrap">
+          <button type="button" class="poster-card-btn" id="poster-thumb-btn" aria-label="Expand promotional brand concept poster">
+            <img
+              src="assets/brand-poster.jpg"
+              alt="Mike's Delights promotional brand concept collage showing the logo badge, royal blue and black truck graphic concept, and soul food platter"
+              class="poster-thumb-img"
+            />
+            <span class="poster-caption">Concept Preview &middot; Click to expand</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect / Inquiries Section -->
+    <section class="section connect-section" id="connect" aria-labelledby="connect-heading">
+      <div class="container connect-grid">
+        <div class="connect-info">
+          <p class="section-kicker blue-text">Get Involved</p>
+          <h2 class="section-title dark-text" id="connect-heading">Start a Conversation with Mike's Delights</h2>
+          <p class="connect-lead">
+            Interested in catering an upcoming gathering, partnering on our planned free-meal
+            outreach, or staying posted as we prepare to launch in North Las Vegas? Send us a note.
+          </p>
+
+          <dl class="contact-details">
+            <div class="contact-detail-row">
+              <dt>Founder</dt>
+              <dd>Michael Smith</dd>
+            </div>
+            <div class="contact-detail-row">
+              <dt>Location</dt>
+              <dd>North Las Vegas, Nevada</dd>
+            </div>
+            <div class="contact-detail-row">
+              <dt>Service Area</dt>
+              <dd>Greater Las Vegas Valley</dd>
+            </div>
+            <div class="contact-detail-row">
+              <dt>Offerings</dt>
+              <dd>Soul Food Truck (In Preparation) &amp; Catering</dd>
+            </div>
+          </dl>
+
+          <div class="social-preview-note">
+            <span class="social-label">Community Channels</span>
+            <p>Official phone, email, social handles, and truck stop schedules will be posted here as launch approaches.</p>
+          </div>
+        </div>
+
+        <div class="connect-form-card">
+          <div class="inquiry-tabs" role="tablist" aria-label="Inquiry type">
+            <button type="button" class="inquiry-tab active" role="tab" aria-selected="true" data-tab="catering" id="tab-catering">
+              Catering
+            </button>
+            <button type="button" class="inquiry-tab" role="tab" aria-selected="false" data-tab="community" id="tab-community">
+              Community Mission
+            </button>
+            <button type="button" class="inquiry-tab" role="tab" aria-selected="false" data-tab="updates" id="tab-updates">
+              Launch Updates
+            </button>
+          </div>
+
+          <form id="inquiry-form" class="inquiry-form" novalidate>
+            <input type="hidden" id="inquiry-type-input" name="inquiryType" value="catering" />
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="input-name">Your Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="input-name" name="name" placeholder="Full name" required />
+              </div>
+              <div class="form-group">
+                <label for="input-email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="input-email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-row-2" id="catering-fields">
+              <div class="form-group">
+                <label for="input-event-type">Event Type</label>
+                <select id="input-event-type" name="eventType">
+                  <option value="Private Event">Private Event</option>
+                  <option value="Corporate Event">Corporate Event</option>
+                  <option value="Family Gathering">Family Gathering</option>
+                  <option value="Special Occasion">Special Occasion</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="input-guests">Estimated Guests</label>
+                <input type="number" id="input-guests" name="guests" min="10" max="1000" placeholder="e.g. 50" />
+              </div>
+            </div>
+
+            <div class="form-group" id="community-fields" hidden>
+              <label for="input-partner-role">How Would You Like to Help?</label>
+              <select id="input-partner-role" name="partnerRole">
+                <option value="Local Partner / Shelter Coordination">Local Partner / Shelter Coordination</option>
+                <option value="Volunteer Interest">Volunteer Interest</option>
+                <option value="Meal Sponsorship Inquiry">Meal Sponsorship Inquiry</option>
+                <option value="General Mission Support">General Mission Support</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="input-message" id="message-label">Event Details or Message</label>
+              <textarea
+                id="input-message"
+                name="message"
+                rows="4"
+                placeholder="Share your target date, neighborhood, menu questions, or any combo ideas..."
+              ></textarea>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-royal btn-block" id="inquiry-submit-btn">
+              Submit Inquiry Preview
+            </button>
+            <p class="form-helper">
+              Demo preview form: displays your confirmation summary instantly without sending data to an external server.
+            </p>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" hidden>
+            <div class="success-icon" aria-hidden="true">&#10003;</div>
+            <h3>Thank You for Reaching Out!</h3>
+            <p id="success-summary"></p>
+            <blockquote class="captured-message-box" id="captured-message-box" hidden></blockquote>
+            <button type="button" class="btn btn-outline-dark btn-sm" id="reset-form-btn">
+              Send Another Note
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo-badge.png" alt="Mike's Delights logo badge" class="footer-logo" />
+        <p class="footer-tagline">Feeding Las Vegas with Love.</p>
+        <p class="footer-slogan">One Community. One Love. One Meal at a Time.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#mission">Our Mission</a></li>
+          <li><a href="#story">Founder's Story</a></li>
+          <li><a href="#menu">Sample Menu</a></li>
+          <li><a href="#catering">Catering Services</a></li>
+          <li><a href="#vision">Brand Vision</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mike's Delights</h4>
+        <ul>
+          <li>Michael Smith, Founder</li>
+          <li>North Las Vegas, Nevada</li>
+          <li>Soul Food Truck &amp; Catering</li>
+          <li><a href="#connect">Get in Touch</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Mike's Delights. All rights reserved.</p>
+        <p>Good Food. Good People. A Little Taste of Home.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Two-Person Combo Builder Modal -->
+  <dialog class="modal-dialog" id="combo-modal" aria-labelledby="combo-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Two-Person Soul Food Special &middot; $30</p>
+          <h3 id="combo-modal-title">Build Your Combo</h3>
+        </div>
+        <button type="button" class="modal-close" id="close-combo-modal" aria-label="Close combo builder">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <fieldset class="combo-fieldset">
+          <legend>Pick 2 Meats <span class="pick-counter" id="meat-counter">0 / 2</span></legend>
+          <div class="combo-options" id="meat-options">
+            <label class="combo-option"><input type="checkbox" name="meat" value="Fried Chicken" /> <span>Fried Chicken</span></label>
+            <label class="combo-option"><input type="checkbox" name="meat" value="BBQ Ribs" /> <span>BBQ Ribs</span></label>
+            <label class="combo-option"><input type="checkbox" name="meat" value="Smothered Pork Chops" /> <span>Smothered Pork Chops</span></label>
+            <label class="combo-option"><input type="checkbox" name="meat" value="Meatloaf" /> <span>Meatloaf</span></label>
+            <label class="combo-option"><input type="checkbox" name="meat" value="Fried Fish" /> <span>Fried Fish</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="combo-fieldset">
+          <legend>Pick 2 Sides <span class="pick-counter" id="side-counter">0 / 2</span></legend>
+          <div class="combo-options" id="side-options">
+            <label class="combo-option"><input type="checkbox" name="side" value="Mac & Cheese" /> <span>Mac &amp; Cheese</span></label>
+            <label class="combo-option"><input type="checkbox" name="side" value="Collard Greens" /> <span>Collard Greens</span></label>
+            <label class="combo-option"><input type="checkbox" name="side" value="Candied Yams" /> <span>Candied Yams</span></label>
+            <label class="combo-option"><input type="checkbox" name="side" value="Green Beans" /> <span>Green Beans</span></label>
+            <label class="combo-option"><input type="checkbox" name="side" value="Cornbread" /> <span>Cornbread</span></label>
+          </div>
+        </fieldset>
+
+        <p class="form-error" id="combo-error" role="alert" hidden></p>
+      </div>
+
+      <div class="modal-footer">
+        <div class="combo-total">
+          <span>Preview Total</span>
+          <strong>$30</strong>
+        </div>
+        <button type="button" class="btn btn-gold" id="apply-combo-btn">Add Selection to Inquiry</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Concept Poster Lightbox Modal -->
+  <dialog class="modal-dialog lightbox-dialog" id="poster-modal" aria-label="Mike's Delights promotional concept poster">
+    <div class="lightbox-inner">
+      <div class="lightbox-header">
+        <span class="lightbox-title">Brand Concept Preview</span>
+        <button type="button" class="modal-close lightbox-close" id="close-poster-modal" aria-label="Close concept poster">&times;</button>
+      </div>
+      <img
+        src="assets/brand-poster.jpg"
+        alt="Full view of the Mike's Delights brand concept collage poster"
+        class="lightbox-img"
+      />
+      <p class="lightbox-caption">
+        Mike's Delights Concept Poster &mdash; Illustrative brand vision for future food truck wrap and community outreach.
+      </p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
